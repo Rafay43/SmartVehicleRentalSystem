@@ -1,0 +1,2 @@
+1|7000|Honda|2015|Car|Generic Vehicle|1|0
+2|7900|city|honda|2015|Car|0|0

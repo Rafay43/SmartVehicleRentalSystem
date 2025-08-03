@@ -1,0 +1,2 @@
+VehicleID: 1, Days: 3, Total: 21000, Date: Sun Aug 03 17:30:04 2025
+VehicleID: 2, Days: 9, Total: 71100, Date: Sun Aug 03 17:33:27 2025
